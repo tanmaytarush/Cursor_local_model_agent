@@ -1,0 +1,11 @@
+[
+  {
+    "key": "tab",
+    "command": "type",
+    "args": {
+      "text": "    "
+    },
+    "when": "editorTextFocus && !editorReadonly && !suggestWidgetVisible && !inSnippetMode && !hasOtherSuggestions"
+  }
+]
+
